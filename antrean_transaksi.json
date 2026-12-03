@@ -1,0 +1,72 @@
+[
+  {
+    "nomorTransaksi": "TRX-20261203-0002",
+    "idUnik": "1924e7ae-d043-4db7-bec0-4c402b6e01d7",
+    "kasir": "Rina",
+    "total": 646000.0,
+    "statusKirim": "Terkirim"
+  },
+  {
+    "nomorTransaksi": "TRX-20261203-0003",
+    "idUnik": "4da72b1e-e69d-4a51-a9ce-fd7a4251962d",
+    "kasir": "Rina",
+    "total": 95950.0,
+    "statusKirim": "Terkirim"
+  },
+  {
+    "nomorTransaksi": "TRX-20261203-0004",
+    "idUnik": "7c51940c-ac35-472c-b722-234e10c023a8",
+    "kasir": "Rina",
+    "total": 100000.0,
+    "statusKirim": "Terkirim"
+  },
+  {
+    "nomorTransaksi": "TRX-20261203-0005",
+    "idUnik": "3cfc4041-0eae-444d-8dd1-aad6cbeeca77",
+    "kasir": "Rina",
+    "total": 167200.0,
+    "statusKirim": "Terkirim"
+  },
+  {
+    "nomorTransaksi": "TRX-20261203-0006",
+    "idUnik": "37c17792-c363-4845-bb25-a16ec3d668df",
+    "kasir": "Rina",
+    "total": 129200.0,
+    "statusKirim": "Terkirim"
+  },
+  {
+    "nomorTransaksi": "TRX-20261203-0007",
+    "idUnik": "d7a548eb-5f74-423b-8d0f-2ab13c58eeb5",
+    "kasir": "Rina",
+    "total": 8000.0,
+    "statusKirim": "Terkirim"
+  },
+  {
+    "nomorTransaksi": "TRX-20261203-0008",
+    "idUnik": "a48884a6-a844-44b0-b430-23b2e231b79e",
+    "kasir": "Rina",
+    "total": 8000.0,
+    "statusKirim": "Terkirim"
+  },
+  {
+    "nomorTransaksi": "TRX-20261203-0009",
+    "idUnik": "d0044263-8fa3-41fd-8169-2891a977fa88",
+    "kasir": "Rina",
+    "total": 10000.0,
+    "statusKirim": "Terkirim"
+  },
+  {
+    "nomorTransaksi": "TRX-20261203-0010",
+    "idUnik": "1bb2c799-eaa5-46fe-ab96-1207dd4e1551",
+    "kasir": "Rina",
+    "total": 10000.0,
+    "statusKirim": "Terkirim"
+  },
+  {
+    "nomorTransaksi": "TRX-20261203-0011",
+    "idUnik": "c910792a-7078-4de2-9672-1625f4efe54a",
+    "kasir": "Rina",
+    "total": 5000.0,
+    "statusKirim": "Terkirim"
+  }
+]

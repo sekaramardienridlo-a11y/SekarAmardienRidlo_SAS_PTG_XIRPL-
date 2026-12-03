@@ -1,0 +1,18 @@
+        TOKO SINAR MART
+   Jl. Mawar No. 12, Kota Contoh
+----------------------------------
+No   : TRX-20261203-0003
+Tgl  : 03/12/2026 09:32
+Kasir: Rina
+----------------------------------
+Beras 5 kg      1 x  68.000  68.000
+Minyak 1 L      1 x  18.000  18.000
+Teh Botol       3 x   5.000  15.000
+----------------------------------
+Subtotal                   101.000
+Diskon 5%                   -5.050
+TOTAL                       95.950
+Transfer                   100.000
+Kembali                          0
+----------------------------------
+  Terima kasih, selamat belanja

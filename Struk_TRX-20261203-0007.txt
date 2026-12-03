@@ -1,0 +1,16 @@
+        TOKO SINAR MART
+   Jl. Mawar No. 12, Kota Contoh
+----------------------------------
+No   : TRX-20261203-0007
+Tgl  : 03/12/2026 10:14
+Kasir: Rina
+----------------------------------
+Air Mineral     2 x   4.000   8.000
+----------------------------------
+Subtotal                     8.000
+Diskon 5%                        0
+TOTAL                        8.000
+Tunai                        8.000
+Kembali                          0
+----------------------------------
+  Terima kasih, selamat belanja
